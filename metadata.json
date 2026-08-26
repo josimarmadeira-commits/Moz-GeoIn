@@ -1,0 +1,6 @@
+{
+  "name": "Mozambique Mining & Infrastructure GIS",
+  "description": "Spatial intelligence and investment opportunity scoring platform for mining cadastre, mineral occurrences, and infrastructure across Mozambique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
